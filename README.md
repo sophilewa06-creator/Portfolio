@@ -7,7 +7,7 @@ Industrial Production Engineer with experience supporting data analysis, data pr
 
 ## Top Projects
 
-###📊 Customer Experience (CX) Improvement through Data Analysis & Visualization
+##📊 Customer Experience (CX) Improvement through Data Analysis & Visualization
 
 Business context:
 A healthcare clinic needed to analyze customer feedback data to identify opportunities to improve patient experience.
